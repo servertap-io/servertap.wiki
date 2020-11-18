@@ -1,6 +1,7 @@
-# WIP
+# Table of Contents
 
-* [The Methods](#the-methods)
+* [Overview](#overview)
+* [API Methods](#api-methods)
   * [`/v1/broadcast`](#v1broadcast)
   * [`/v1/economy`](#v1economy)
   * [`/v1/economy/pay`](#v1economypay)
@@ -21,7 +22,15 @@
   * [`/v1/worlds/:worldUuid`](#v1worldsworlduuid)
   * [`/v1/worlds/:worldUuid/save`](#v1worldsworlduuidsave)
 
-# The methods
+# Overview
+
+All API requests are documented relative to the server's base URL.
+
+e.g. if your server is `my.minecraftserver.com` then calls to the ServerTap
+API would be `my.minecraftserver.com:4567/v1/ping` for example (assuming you
+left `port` at default in your [Config file](/Configuration)).
+
+# API Methods
 
 ## `/v1/broadcast`
 
