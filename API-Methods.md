@@ -28,13 +28,14 @@ All API requests are documented relative to the server's base URL.
 
 e.g. if your server is `my.minecraftserver.com` then calls to the ServerTap
 API would be `my.minecraftserver.com:4567/v1/ping` for example (assuming you
-left `port` at default in your [Config file](/Configuration)).
+left `port` at default in your [Config file](https://github.com/phybros/servertap/wiki/Configuration)).
 
 # API Methods
 
 ## `/v1/broadcast`
 
 Since: 0.0.1
+
 POST
 
 ## `/v1/economy`
