@@ -21,3 +21,7 @@ The release plugin will automatically update the `version` in `src/main/resource
 ## Automatically created commits
 
 You will get 2 commits automatically pushed to Github under your name as part of this process: 1 will increment the version numbers to the release version (e.g. `v0.0.3`) and the second will then subsequently update them again to the Next version (e.g. `v0.0.4-SNAPSHOT`)
+
+## Automatically built JAR file
+
+Github actions will build the release JAR for you. Just go to the Actions tab, and click on the build with your release TAG next to it. At the bottom of the Page will be a "Release" that you can download. This is a ZIP with the packaged JAR in it. This should be used in the Create Release page.
