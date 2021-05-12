@@ -20,5 +20,4 @@ The release plugin will automatically update the `version` in `src/main/resource
 
 ## Automatically created commits
 
-You will get 3 commits automatically pushed to Github under your name as part of this process:
-
+You will get 2 commits automatically pushed to Github under your name as part of this process: 1 will increment the version numbers to the release version (e.g. `v0.0.3`) and the second will then subsequently update them again to the Next version (e.g. `v0.0.4-SNAPSHOT`)
